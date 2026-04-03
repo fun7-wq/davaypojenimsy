@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Одинокие сердца Некста | Спецвыпуск</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        next: {
+                            dark: '#0f0f11',
+                            card: '#1a1a1f',
+                            gold: '#d4af37',
+                            accent: '#e63946'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0f0f11; color: #f3f4f6; overflow-x: hidden; }
+        .glass { background: rgba(26, 26, 31, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .text-gradient-gold { background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .text-gradient-red { background: linear-gradient(to right, #ff416c, #ff4b2b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card-hover { transition: transform 0.4s ease, box-shadow 0.4s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.5); }
+        
+        /* Interactive Quiz Animations */
+        .fade-in { animation: fadeIn 0.5s ease-in forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="antialiased selection:bg-next-gold selection:text-black">
+
+    <!-- Header / Cover -->
+    <header class="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-20"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-next-dark/80 to-next-dark"></div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-20">
+            <span class="uppercase tracking-[0.3em] text-xs font-bold text-gray-400 mb-4 block">Эксклюзивный спецвыпуск журнала</span>
+            <h1 class="font-serif text-5xl md:text-7xl font-black mb-6 leading-tight">
+                Одинокие <br>
+                <span class="text-gradient-gold">Сердца Некста</span>
+            </h1>
+            <div class="w-24 h-1 bg-next-accent mx-auto mb-6"></div>
+            <p class="text-xl md:text-2xl font-light text-gray-300">
+                ПРЕМЬЕРА РУБРИКИ:<br>
+                <strong class="font-serif italic text-white tracking-wide">Одинокие Дамы Некста</strong>
+            </p>
+            <p class="mt-6 text-sm text-gray-400 max-w-2xl mx-auto">
+                Они не ищут простых путей. Они разбивают сердца, сносят крыши и правят чатами. 
+                Встречайте главных героинь этого сезона. Хватит ли у тебя смелости написать им?
+            </p>
+            <a href="#ladies" class="inline-block mt-10 px-8 py-3 rounded-full border border-gray-600 hover:border-white transition duration-300">
+                Познакомиться <i class="fas fa-chevron-down ml-2 text-sm"></i>
+            </a>
+        </div>
+    </header>
+
+    <main id="ladies" class="max-w-6xl mx-auto px-4 py-12 md:py-20 space-y-20 md:space-y-32">
+
+        <!-- LADY 1: JULIA -->
+        <section class="relative">
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-yellow-600/10 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="flex flex-col lg:flex-row gap-12 items-center glass p-8 md:p-12 rounded-3xl card-hover relative z-10 border-t border-yellow-900/30">
+                <!-- Media -->
+                <div class="w-full lg:w-2/5 relative group">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-yellow-500 to-transparent opacity-20 rounded-2xl group-hover:opacity-40 transition duration-500"></div>
+                    <!-- Using video tag for mp4 -->
+                    <video src="https://i.imgur.com/PGfkgff.mp4" autoplay loop muted playsinline class="w-full h-[450px] md:h-[600px] object-cover rounded-2xl shadow-[0_0_30px_rgba(212,175,55,0.15)] ring-1 ring-white/10 relative z-10"></video>
+                    
+                    <div class="absolute bottom-4 left-4 right-4 glass p-4 rounded-xl z-20 text-center">
+                        <span class="text-xs uppercase tracking-widest text-yellow-500 font-bold">Статус</span>
+                        <p class="font-serif italic text-lg text-white">«Я идеальная»</p>
+                    </div>
+                </div>
+
+                <!-- Info -->
+                <div class="w-full lg:w-3/5 space-y-6">
+                    <div class="flex items-center space-x-4 mb-2">
+                        <span class="px-3 py-1 text-xs font-bold bg-yellow-500/20 text-yellow-400 rounded-full border border-yellow-500/30">Анкета №1</span>
+                        <span class="text-gray-400 text-sm"><i class="fas fa-map-marker-alt text-yellow-600 mr-1"></i> Москва</span>
+                    </div>
+                    
+                    <h2 class="font-serif text-5xl font-bold">Юлия</h2>
+                    
+                    <div class="flex flex-wrap gap-2 text-sm font-medium">
+                        <span class="px-3 py-1 bg-next-dark rounded-md text-gray-300">35 лет</span>
+                        <span class="px-3 py-1 bg-next-dark rounded-md text-gray-300">172 см / 60 кг</span>
+                        <span class="px-3 py-1 bg-next-dark rounded-md text-gray-300">Водолей (на 55-65%)</span>
+                        <span class="px-3 py-1 bg-next-dark rounded-md text-gray-300">4-й размер 🔥</span>
+                    </div>
+
+                    <div class="space-y-4 text-gray-300 leading-relaxed mt-6">
+                        <p>Яркая брюнетка с серыми глазами, пухлыми губами, белыми зубами и ослепительной улыбкой. Девушка, которая прекрасно знает себе цену. Собственница, капризная, требовательная к вниманию, с высоким либидо и не скрывающая этого. Классическая «роковая женщина» с нотками самоиронии (честно признается, что плохо готовит, чутко спит и обожает тру-крайм).</p>
+                        
+                        <div class="p-5 bg-next-dark/50 border-l-4 border-yellow-500 rounded-r-xl my-6">
+                            <h4 class="text-white font-bold mb-2 font-serif text-xl">Кого ищет (Идеальный муж):</h4>
+                            <p class="italic">«Обычные парни мимо! Нужен извращенец и социопат с говнистым характером. Иначе мои капризы нормальный мужчина просто не вывезет.»</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8">
+                        <div class="glass p-4 rounded-xl border-t border-yellow-500/20">
+                            <h5 class="text-yellow-400 font-bold mb-1 text-sm uppercase">Трагедия на WB</h5>
+                            <p class="text-xs text-gray-400">Взяла в примерочную 47 товаров. К концу примерки расплакалась, оплакивая все печали мира.</p>
+                        </div>
+                        <div class="glass p-4 rounded-xl border-t border-yellow-500/20">
+                            <h5 class="text-yellow-400 font-bold mb-1 text-sm uppercase">Эффектный уход</h5>
+                            <p class="text-xs text-gray-400">При разводе так сильно орала на бывшего мужа, что он от этого... возбудился.</p>
+                        </div>
+                        <div class="glass p-4 rounded-xl border-t border-yellow-500/20 md:col-span-2">
+                            <h5 class="text-yellow-400 font-bold mb-1 text-sm uppercase">Статус Инкогнито</h5>
+                            <p class="text-xs text-gray-400">Ни разу ни с кем из чата не встречалась в реальности. Обещала показать свою фотку будущему мужу — <strong class="text-white">это твой идеальный момент.</strong> Может спокойно зайти в чат и попросить скинуть детородный орган в ленту.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <a href="https://t.me/aluna88" target="_blank" class="inline-flex items-center justify-center w-full md:w-auto px-8 py-4 bg-gradient-to-r from-yellow-600 to-yellow-500 text-black font-bold rounded-full hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] transition-all transform hover:scale-105">
+                            <i class="fab fa-telegram-plane mr-2 text-xl"></i> Написать Идеальной
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LADY 2: SOVA -->
+        <section class="relative">
+            <div class="absolute top-0 left-0 -ml-20 -mt-20 w-96 h-96 bg-red-600/10 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="flex flex-col lg:flex-row-reverse gap-12 items-center glass p-8 md:p-12 rounded-3xl card-hover relative z-10 border-t border-red-900/30">
+                <!-- Media -->
+                <div class="w-full lg:w-2/5 relative group">
+                    <div class="absolute inset-0 bg-gradient-to-bl from-red-600 to-transparent opacity-20 rounded-2xl group-hover:opacity-40 transition duration-500"></div>
+                    <img src="https://i.imgur.com/FA1svxu.jpeg" alt="Sova" class="w-full h-[450px] md:h-[600px] object-cover rounded-2xl shadow-[0_0_30px_rgba(220,38,38,0.15)] ring-1 ring-white/10 relative z-10">
+                    
+                    <div class="absolute bottom-4 left-4 right-4 glass p-4 rounded-xl z-20 text-center">
+                        <span class="text-xs uppercase tracking-widest text-next-accent font-bold">Жизненное кредо</span>
+                        <p class="font-serif italic text-lg text-white">«Хуев нет, но мы держимся!»</p>
+                    </div>
+                </div>
+
+                <!-- Info -->
+                <div class="w-full lg:w-3/5 space-y-6">
+                    <div class="flex items-center justify-end md:justify-start space-x-4 mb-2">
+                        <span class="px-3 py-1 text-xs font-bold bg-red-500/20 text-red-400 rounded-full border border-red-500/30">Анкета №2</span>
+                        <span class="text-gray-400 text-sm"><i class="fas fa-map-marker-alt text-red-600 mr-1"></i> Ульяновск</span>
+                    </div>
+                    
+                    <h2 class="font-serif text-5xl font-bold">Сова <span class="text-2xl text-gray-500 font-sans block mt-2">(Регина Сергеевна)</span></h2>
+                    
+                    <div class="flex flex-wrap gap-2 text-sm font-medium">
+                        <span class="px-3 py-1 bg-next-dark rounded-md text-gray-300">33 года</span>
+                        <span class="px-3 py-1 bg-next-dark rounded-md text-gray-300">172 см / 70 кг</span>
+                        <span class="px-3 py-1 bg-next-dark rounded-md text-gray-300">Самокритично: «Плоская»</span>
+                        <span class="px-3 py-1 bg-red-900/30 text-red-400 rounded-md border border-red-500/20">Регина Бесоебка</span>
+                    </div>
+
+                    <div class="space-y-4 text-gray-300 leading-relaxed mt-6">
+                        <p>Ураган и «агрессивный лидер» чата. За ее виртуозным матом, капслоком и угрозами скрывается ранимая душа, любящая нежность, доброту и ласку. Юмористка. Работает в суровом мужском коллективе, где научилась вовремя включать беззащитную девочку («Работа меня ебет и кормит»). В зависимости от настроения, назначает себя то гинекологом, то главным проктологом чата.</p>
+                        
+                        <div class="p-5 bg-next-dark/50 border-r-4 border-red-500 rounded-l-xl my-6 text-right">
+                            <h4 class="text-white font-bold mb-2 font-serif text-xl">Кого ищет (Идеальный мужчина):</h4>
+                            <p class="italic">«Ватники мимо! С мужчиной должно быть спокойно, а не как пациентка псих. клиники. Мужчины меня боятся и "не вывозят", мне нужен тот, кто "выше" по характеру и статусу, чтобы я могла расслабиться и вспомнить, что я женщина, а не боец.»</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8">
+                        <div class="glass p-4 rounded-xl border-t border-red-500/20 md:col-span-2">
+                            <h5 class="text-red-400 font-bold mb-1 text-sm uppercase">Бизнес-леди</h5>
+                            <p class="text-xs text-gray-400">Настолько ненавидит своего чатовского оппонента SouL'а (называя его лысой путаной), что однажды пыталась сдать его пятую точку в аренду за 50 рублей в час.</p>
+                        </div>
+                        <div class="glass p-4 rounded-xl border-t border-red-500/20">
+                            <h5 class="text-red-400 font-bold mb-1 text-sm uppercase">Стиль общения</h5>
+                            <p class="text-xs text-gray-400">Виртуозный мат и капслок. Легко может пообещать «надавать по жопе».</p>
+                        </div>
+                        <div class="glass p-4 rounded-xl border-t border-red-500/20">
+                            <h5 class="text-red-400 font-bold mb-1 text-sm uppercase">Чатовский доктор</h5>
+                            <p class="text-xs text-gray-400">«Я проктолог некста, я врач». Диагнозы ставит по аватарке и сообщениям.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <a href="https://t.me/SovaNNa3" target="_blank" class="inline-flex items-center justify-center w-full md:w-auto px-8 py-4 bg-gradient-to-r from-red-700 to-red-500 text-white font-bold rounded-full hover:shadow-[0_0_20px_rgba(220,38,38,0.4)] transition-all transform hover:scale-105">
+                            <i class="fab fa-telegram-plane mr-2 text-xl"></i> Написать Сове
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE QUIZ SECTION -->
+        <section class="max-w-3xl mx-auto text-center mt-20 md:mt-32 mb-10 md:mb-20 relative z-20">
+            <div class="absolute inset-0 bg-gradient-to-r from-yellow-500/10 to-red-500/10 blur-3xl rounded-full z-0"></div>
+            
+            <div class="relative z-10 glass p-6 md:p-12 rounded-3xl border border-gray-700 shadow-2xl">
+                <h2 class="font-serif text-3xl md:text-5xl font-bold mb-4">Интерактив: Кто твоя Богиня?</h2>
+                <p class="text-gray-400 mb-8">Пройди короткий краш-тест и узнай, с кем из Дам Некста у тебя больше шансов выжить.</p>
+                
+                <div id="quiz-container" class="min-h-[300px] flex flex-col justify-center">
+                    <!-- Quiz Content dynamically injected here -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-white/5 bg-next-dark py-10 mt-20 text-center relative z-20">
+        <h2 class="font-serif text-2xl font-bold text-white opacity-80">Одинокие Сердца Некста</h2>
+        <p class="text-gray-600 text-sm mt-2">© 2024 Все права защищены. Ни один проктолог при создании не пострадал.</p>
+    </footer>
+
+    <!-- Quiz Logic -->
+    <script>
+        const questions = [
+            {
+                question: "Как ты реагируешь, когда женщина устраивает истерику с криками?",
+                answers: [
+                    { text: "Меня это странным образом возбуждает...", julia: 2, sova: 0 },
+                    { text: "Я спокоен как скала. Успокою ее, покажу кто тут мужчина.", julia: 0, sova: 2 },
+                    { text: "Плачу вместе с ней и вызываю полицию.", julia: -1, sova: -1 }
+                ]
+            },
+            {
+                question: "Вы пошли на шоппинг. Она берет 47 вещей в примерочную и начинает там рыдать. Твои действия?",
+                answers: [
+                    { text: "Терпеливо жду. Она же идеальная, ей можно.", julia: 2, sova: 0 },
+                    { text: "Захожу к ней и крою матом, чтобы пришла в себя (лечебный капслок).", julia: 0, sova: 2 },
+                    { text: "Сбегаю домой смотреть тру-крайм.", julia: 1, sova: 0 }
+                ]
+            },
+            {
+                question: "Кого из чата ты недолюбливаешь больше всего?",
+                answers: [
+                    { text: "Обычных скучных парней.", julia: 2, sova: 0 },
+                    { text: "Лысую путану SouL'а! Сдал бы его зад в аренду.", julia: 0, sova: 2 },
+                    { text: "Слабых ватников.", julia: 0, sova: 2 }
+                ]
+            },
+            {
+                question: "Твой идеальный медицинский осмотр проводит:",
+                answers: [
+                    { text: "Тот, кому я готов скинуть свой детородный орган в чат.", julia: 2, sova: 0 },
+                    { text: "Главный проктолог чата.", julia: 0, sova: 2 }
+                ]
+            }
+        ];
+
+        let currentQuestion = 0;
+        let scores = { julia: 0, sova: 0 };
+
+        const quizContainer = document.getElementById('quiz-container');
+
+        function renderQuestion() {
+            quizContainer.innerHTML = ''; // Clear
+            
+            if (currentQuestion >= questions.length) {
+                showResult();
+                return;
+            }
+
+            const q = questions[currentQuestion];
+            
+            const questionEl = document.createElement('h3');
+            questionEl.className = "text-xl md:text-2xl font-bold text-white mb-8 fade-in";
+            questionEl.innerText = `${currentQuestion + 1}/${questions.length}. ${q.question}`;
+            quizContainer.appendChild(questionEl);
+
+            const buttonsContainer = document.createElement('div');
+            buttonsContainer.className = "space-y-4 fade-in";
+            // Stagger animation delay
+            buttonsContainer.style.animationDelay = "0.1s";
+
+            q.answers.forEach((answer, index) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full p-4 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl text-left text-gray-200 transition-all hover:scale-[1.02] active:scale-95";
+                btn.innerText = answer.text;
+                btn.onclick = () => handleAnswer(answer.julia, answer.sova);
+                buttonsContainer.appendChild(btn);
+            });
+
+            quizContainer.appendChild(buttonsContainer);
+        }
+
+        function handleAnswer(juliaPoints, sovaPoints) {
+            scores.julia += juliaPoints;
+            scores.sova += sovaPoints;
+            currentQuestion++;
+            renderQuestion();
+        }
+
+        function showResult() {
+            let resultHTML = `<div class="fade-in">`;
+            
+            if (scores.julia > scores.sova) {
+                resultHTML += `
+                    <div class="inline-block p-4 rounded-full bg-yellow-500/20 text-yellow-400 mb-6">
+                        <i class="fas fa-crown text-4xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-serif font-bold text-white mb-4">Твой выбор — Юля (Идеальная)!</h3>
+                    <p class="text-gray-300 mb-8 leading-relaxed">Поздравляем! Ты официальный кандидат в извращенцы и социопаты, способный вывезти любые капризы. Готовься к обсуждению тру-крайма, ночным бодрствованиям и громким скандалам, переходящим в страсть!</p>
+                    <a href="https://t.me/aluna88" target="_blank" class="inline-block px-8 py-4 bg-gradient-to-r from-yellow-600 to-yellow-500 text-black font-bold rounded-full hover:shadow-lg transition transform hover:-translate-y-1">Написать Юле прямо сейчас</a>
+                `;
+            } else if (scores.sova > scores.julia) {
+                resultHTML += `
+                    <div class="inline-block p-4 rounded-full bg-red-500/20 text-red-400 mb-6">
+                        <i class="fas fa-fire text-4xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-serif font-bold text-white mb-4">Твой выбор — Сова (Регина)!</h3>
+                    <p class="text-gray-300 mb-8 leading-relaxed">Мое уважение! Ты не ватник и готов взять ответственность за агрессивного лидера с ранимой душой. С тобой она сможет снять маску проктолога и побыть слабой женщиной. Береги ее (иначе надают по жопе)!</p>
+                    <a href="https://t.me/SovaNNa3" target="_blank" class="inline-block px-8 py-4 bg-gradient-to-r from-red-700 to-red-500 text-white font-bold rounded-full hover:shadow-lg transition transform hover:-translate-y-1">Написать Сове прямо сейчас</a>
+                `;
+            } else {
+                resultHTML += `
+                    <div class="inline-block p-4 rounded-full bg-gray-500/20 text-gray-400 mb-6">
+                        <i class="fas fa-skull text-4xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-serif font-bold text-white mb-4">Осторожно: Риск невывоза!</h3>
+                    <p class="text-gray-300 mb-8 leading-relaxed">Твои ответы разделились. Либо у тебя раздвоение личности, либо Дамы Некста разорвут тебя на части. Пиши обеим на свой страх и риск!</p>
+                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                        <a href="https://t.me/aluna88" target="_blank" class="px-6 py-3 border border-yellow-500 text-yellow-400 rounded-full hover:bg-yellow-500 hover:text-black transition">Рискнуть с Юлей</a>
+                        <a href="https://t.me/SovaNNa3" target="_blank" class="px-6 py-3 border border-red-500 text-red-400 rounded-full hover:bg-red-500 hover:text-white transition">Рискнуть с Совой</a>
+                    </div>
+                `;
+            }
+            
+            resultHTML += `
+                <button onclick="resetQuiz()" class="mt-8 text-sm text-gray-500 hover:text-white underline">Пройти тест заново</button>
+            </div>`;
+            
+            quizContainer.innerHTML = resultHTML;
+        }
+
+        function resetQuiz() {
+            currentQuestion = 0;
+            scores = { julia: 0, sova: 0 };
+            renderQuestion();
+        }
+
+        // Init
+        renderQuestion();
+    </script>
+</body>
+</html>
